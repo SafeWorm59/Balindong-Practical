@@ -1,0 +1,56 @@
+<resources>
+    <string name="app_name">Calculator</string>
+
+    <string-array name="calculators">
+        <item>Basic Calculator</item>
+        <item>Base Number Calculator</item>
+        <item>Unit Converter</item>
+    </string-array>
+
+    <string-array name="bases">
+        <item>Decimal (10)</item>
+        <item>Binary (2)</item>
+        <item>Octal (8)</item>
+        <item>Hexadecimal (16)</item>
+    </string-array>
+
+    <string-array name="units_length_from">
+        <item>Centimeters</item>
+        <item>Inches</item>
+    </string-array>
+
+    <string-array name="units_length_to">
+        <item>Inches</item>
+        <item>Centimeters</item>
+    </string-array>
+
+    <string-array name="units_weight_from">
+        <item>Kilograms</item>
+        <item>Pounds</item>
+    </string-array>
+
+    <string-array name="units_weight_to">
+        <item>Pounds</item>
+        <item>Kilograms</item>
+    </string-array>
+
+    <string-array name="units_temp_from">
+        <item>Celsius</item>
+        <item>Fahrenheit</item>
+    </string-array>
+
+    <string-array name="units_temp_to">
+        <item>Fahrenheit</item>
+        <item>Celsius</item>
+    </string-array>
+
+    <string-array name="units_area_from">
+        <item>Square Meters</item>
+        <item>Square Feet</item>
+    </string-array>
+
+    <string-array name="units_area_to">
+        <item>Square Feet</item>
+        <item>Square Meters</item>
+    </string-array>
+</resources>
